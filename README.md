@@ -1,5 +1,5 @@
 # Simulador Examen Final Informática 2025
-## PRECEPTOR
+## PRECEPTOR TURNO NOCHE
 
 **Para proyecto es necesario tener:**
 * abierto tu usuario de google,
@@ -28,7 +28,7 @@ El resultado de su trabajo, debe quedar como se muestra a continuación:
 
 ## 2. Instrucciones para Desarrollo e Implementación
 **Paso 1:**
-* En Github, crea un repositorio llamado **examen_julio-2025**
+* En Github, crea un repositorio llamado **SIMULADOR_EXAMEN_TN_2025**
 
 **Paso 3**
 * **Solicitar a  [perplexity.ai](https://www.perplexity.ai/) lo siguiente:** (click derecho → "Abrir en nueva pestaña")
